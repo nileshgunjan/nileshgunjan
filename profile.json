@@ -1,0 +1,118 @@
+{
+  "username": "nileshgunjan",
+  "name": "Nilesh Gunjan",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Software engineer",
+    "performance",
+    "efficient systems"
+  ],
+  "chips": [
+    "@nileshgunjan",
+    "Inventory Source / Flxpoint"
+  ],
+  "headlines": [
+    "I make slow systems fast.",
+    "Same hardware. More work done.",
+    "The fastest call is the one you never make."
+  ],
+  "about": "I make systems do more with the resources they already have. At Inventory Source / Flxpoint I work on backend jobs, APIs and data pipelines: remove the calls, queries and copies that never needed to happen, then batch, cache and parallelise what is left.",
+  "links": [],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "nse-scanner",
+      "private": true,
+      "description": "Scans NSE stocks in parallel, in half the memory it first needed.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "relay-api-workbench",
+      "description": "A Postman-like API workbench where requests run on the server.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    }
+  ],
+  "tools": [
+    "java",
+    "spring",
+    "postgres",
+    "redis",
+    "vue",
+    "js",
+    "aws",
+    "docker",
+    "py",
+    "ts",
+    "nodejs"
+  ],
+  "craft_subtitle": "techniques from work I have shipped",
+  "craft": [
+    {
+      "title": "Fewer calls",
+      "motif": "merge",
+      "text": "Batch the writes, drop duplicate requests, skip uploads that have not changed."
+    },
+    {
+      "title": "Adaptive batches",
+      "motif": "adapt",
+      "text": "Batch size doubles while requests succeed and halves when one fails."
+    },
+    {
+      "title": "Bounded memory",
+      "motif": "bound",
+      "text": "Caches with a hard cap. My own side project now runs in half the memory."
+    },
+    {
+      "title": "Parallel by design",
+      "motif": "lanes",
+      "text": "Split work across processors, and leave room for everything else."
+    }
+  ],
+  "work": {
+    "employer": "Inventory Source / Flxpoint",
+    "note": "October 2019 to December 2026",
+    "summary": "Supplier and marketplace integrations, automation jobs, APIs and the database behind them, with Vue on the frontend.",
+    "stats": [
+      [
+        "4,028",
+        "commits"
+      ],
+      [
+        "3,414",
+        "merged pull requests"
+      ],
+      [
+        "7 years",
+        "in the codebase"
+      ]
+    ],
+    "languages": [
+      {
+        "name": "Java",
+        "commits": 2127,
+        "files": 7872,
+        "color": "#b07219"
+      },
+      {
+        "name": "SQL",
+        "commits": 475,
+        "files": 672,
+        "color": "#e38c00"
+      },
+      {
+        "name": "Vue",
+        "commits": 130,
+        "files": 224,
+        "color": "#41b883"
+      },
+      {
+        "name": "JavaScript",
+        "commits": 100,
+        "files": 531,
+        "color": "#f1e05a"
+      }
+    ]
+  }
+}
